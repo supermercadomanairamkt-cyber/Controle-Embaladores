@@ -1,4 +1,4 @@
 // TROQUE PELOS DADOS DO SEU PROJETO SUPABASE
 // Supabase > Project Settings > API
-window.SUPABASE_URL = "COLE_AQUI_A_URL_DO_SUPABASE";
-window.SUPABASE_ANON_KEY = "COLE_AQUI_A_CHAVE_ANON_PUBLIC";
+window.SUPABASE_URL = "https://yboyjuccwrwmqxrzkmwv.supabase.co";
+window.SUPABASE_ANON_KEY = "sb_publishable_ngdmI5cKF-8eQEHUfxhr8Q_ztOBPaGC";
