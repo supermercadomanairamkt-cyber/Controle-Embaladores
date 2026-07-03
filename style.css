@@ -1,0 +1,141 @@
+body{
+    margin:0;
+    background:#0408f5;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:450px;
+    max-width: calc(100% - 30px);
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 0px 15px rgba(0,0,0,.15);
+}
+
+h1{
+    color:#0509f7;
+    text-align:center;
+}
+
+h2{
+    text-align:center;
+    color:#0e0d0d;
+    margin-bottom:30px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    margin-top:25px;
+    padding:15px;
+    background:#0509f7;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0306c9;
+}
+
+.botao-secundario{
+    margin-top:10px;
+    padding:10px;
+    font-size:15px;
+    background:#333;
+}
+
+.status{
+    padding:12px;
+    border-radius:8px;
+    text-align:center;
+    font-weight:bold;
+    margin-bottom:15px;
+    background:#fff3cd;
+    color:#856404;
+}
+
+.status.sucesso{
+    background:#d4edda;
+    color:#155724;
+}
+
+.status.erro{
+    background:#f8d7da;
+    color:#721c24;
+}
+
+.painel{
+    margin-top:30px;
+    padding:20px;
+    background:#f8f9fa;
+    border-radius:12px;
+}
+
+.painel h3{
+    text-align:center;
+    color:#0509f7;
+}
+
+.entrega{
+    background:#eef2ff;
+    color:#111;
+    padding:15px;
+    margin-top:10px;
+    border-left:5px solid #2504e0;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.embalador-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+    padding: 8px;
+    border-bottom: 1px solid #0d09f3;
+}
+
+.embalador-item button{
+    width: auto;
+    margin-top: 0;
+    padding: 8px 14px;
+    background:#f00303;
+    color:rgb(237, 241, 237);
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.embalador-item button:hover{
+    background:#c9302c;
+}
+
+.historico-item{
+    background:#ffffff;
+    padding:12px;
+    margin-top:10px;
+    border-radius:8px;
+    border-left:5px solid #555;
+    font-size:14px;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Embaladores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SUPERMERCADO MANAÍRA</h1>
+        <h2>Controle de Embaladores</h2>
+
+        <div id="status-banco" class="status">Conectando ao banco de dados...</div>
+
+        <label for="codigo-embalador">Código do Embalador</label>
+        <input type="text" id="codigo-embalador" placeholder="Bipe o crachá" autocomplete="off">
+
+        <label for="modalidade">Modalidade</label>
+        <select id="modalidade">
+            <option>Estacionamento</option>
+            <option>Casa 500m</option>
+            <option>Casa 1000m</option>
+            <option>Voltando da entrega</option>
+        </select>
+
+        <button id="btn-registrar">Registrar</button>
+
+        <div class="painel">
+            <h3>Entregas em andamento</h3>
+            <div id="lista-entregas">
+                <p>Nenhuma entrega em andamento.</p>
+            </div>
+        </div>
+
+        <div class="painel">
+            <h3>Cadastro de Embaladores</h3>
+
+            <label for="novo-codigo">Código</label>
+            <input type="text" id="novo-codigo" placeholder="Ex: 0004" autocomplete="off">
+
+            <label for="novo-nome">Nome</label>
+            <input type="text" id="novo-nome" placeholder="Ex: Marcos" autocomplete="off">
+
+            <button id="btn-cadastrar">Cadastrar Embalador</button>
+
+            <div id="lista-embaladores"></div>
+        </div>
+
+        <div class="painel">
+            <h3>Histórico de Entregas</h3>
+            <button id="btn-atualizar-historico" class="botao-secundario">Atualizar histórico</button>
+            <div id="lista-historico">
+                <p>Nenhuma entrega finalizada ainda.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
